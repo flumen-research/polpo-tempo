@@ -1,0 +1,20 @@
+{
+  "name": "Hybrid-37",
+  "arm": "Hybrid",
+  "version": "0.8.0.dev1",
+  "parameters": 12686,
+  "sha256": "916c924404020cd0df937a237034e36512d245e8a3af3cd747f2e6e73be8b9c7",
+  "base_sha256": "f66766662bd940bb6aeebb132b54d0f9fde918ca5fcca2b62b51a3235a443710",
+  "head_sha256": "1b0a172ffaa5d546afcd591ffb9fcc1b7582cef12152f6138305daa4d0a9162e",
+  "units": [
+    "signed",
+    "price"
+  ],
+  "min_history": 49,
+  "assets": [
+    2,
+    100
+  ],
+  "trained_horizon": 260,
+  "format": "polpo-finance08-v1"
+}

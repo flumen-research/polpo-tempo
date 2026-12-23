@@ -1,0 +1,4 @@
+# CPU reference on Linux x86-64, Python 3.12. Select the PyTorch CPU index for torch.
+numpy==2.5.5
+torch==2.7.1
+safetensors==0.8.0

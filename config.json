@@ -1,0 +1,34 @@
+{
+  "name": "Coupling-37",
+  "version": "0.1.0",
+  "loader": "polpo_finance.FinanceNano",
+  "base": "base",
+  "correction": "Coupling-37.safetensors",
+  "parameters": 13964,
+  "seed": 37,
+  "axes": [
+    "batch",
+    "draw",
+    "asset",
+    "lead"
+  ],
+  "modes": [
+    "price",
+    "signed"
+  ],
+  "assets": [
+    2,
+    100
+  ],
+  "min_history": 32,
+  "horizon": [
+    1,
+    260
+  ],
+  "sha256": {
+    "base/model.safetensors": "916c924404020cd0df937a237034e36512d245e8a3af3cd747f2e6e73be8b9c7",
+    "base/config.json": "952f031b4c34e1fa3ad78713fd07e3083652513178a3087d1e8d54317d335530",
+    "Coupling-37.safetensors": "62d4e225c1c870820c279b07998bc77371e79589c647ae978323e97255e7b441"
+  },
+  "license": "Apache-2.0"
+}
